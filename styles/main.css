@@ -1,0 +1,53 @@
+body {
+  background-image: url(../assets/images/Background_Contacts.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#container {
+}
+#info {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: center;
+  margin-top: 1;
+  gap: 8px;
+  margin-top: 390px;
+  font-family: var(--title-lg);
+}
+#info h3 {
+  font-family: var(--subtitle);
+  color: var(--gray-200);
+}
+
+#info h3,
+h4 {
+  font: var(--text-sm);
+}
+
+#info h4 {
+  color: var(--red);
+}
+#article-info {
+  display: inline;
+}
+
+#stack {
+  color: aliceblue;
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+#desc {
+  display: flex;
+  justify-content: center;
+  color: var(--gray-300);
+  font: var(--text-sm);
+  margin-top: 20px;
+}
+
+#stack h1 {
+  font: var(--title-lg);
+  color: var(--gray-100);
+}

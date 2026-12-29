@@ -1,0 +1,15 @@
+.sub-lg {
+  font: var(--title-lg);
+}
+
+.subtitle {
+  font: var(--subtitle);
+}
+
+.text-sm {
+  font: var(--text-sm);
+}
+
+.text-lg {
+  font: var(--title-lg);
+}

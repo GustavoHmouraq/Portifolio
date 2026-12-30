@@ -12,7 +12,27 @@
 }
 
 .text-sm {
-  font: var(--text-sm);
+  /* Lorem ipsum dolor sit amet consectetur. Viverra sed laoreet eu ornare. */
+
+  width: 298px;
+  height: 40px;
+
+  /* Text Sm */
+  font-family: "Maven Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  /* ou 20px */
+
+  /* Base/gray-200 */
+  color: #c0c4ce;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
 }
 
 .text-lg {
@@ -27,4 +47,53 @@
   font-weight: 700;
   font-size: 44px;
   line-height: 120%;
+}
+
+.title-sm {
+  /* Title */
+
+  width: 298px;
+  height: 19px;
+
+  /* Title Sm */
+  font-family: "Asap";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 120%;
+  /* ou 19px */
+
+  /* Base/gray-100 */
+  color: #e2e4e9;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  align-self: stretch;
+  flex-grow: 0;
+}
+
+.teste {
+  /* Transformo necessidades em aplicações reais, evolventes e funcionais. Desenvolvo sistemas através da minha paixão pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos. */
+
+  width: 680px;
+  height: 40px;
+
+  /* Text Sm */
+  font-family: "Maven Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  /* ou 20px */
+  text-align: center;
+
+  /* Base/gray-300 */
+  color: #878ea1;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 1;
+  align-self: stretch;
+  flex-grow: 0;
 }

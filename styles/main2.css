@@ -68,3 +68,56 @@
 #header h1 {
   color: var(--gray-100);
 }
+
+#travelgram {
+  display: block;
+}
+
+#travelgram p,
+h3 {
+  margin-top: 10px;
+}
+#tech-news {
+  display: block;
+}
+#tech-news p,
+h3 {
+  margin-top: 10px;
+}
+#zingen {
+  display: block;
+}
+#zingen p,
+h3 {
+  margin-top: 10px;
+}
+#refund {
+  display: block;
+}
+#refund p,
+h3 {
+  margin-top: 10px;
+}
+#pagina-de-turismo {
+  display: block;
+}
+
+#pagina-de-turismo p,
+h3 {
+  margin-top: 10px;
+}
+#pagina-de-receita {
+  display: block;
+}
+
+#pagina-de-receita p,
+h3 {
+  margin-top: 10px;
+}
+#container-2 h3 {
+  color: var(--gray-100);
+}
+
+#container p {
+  color: var(--gray-200);
+}

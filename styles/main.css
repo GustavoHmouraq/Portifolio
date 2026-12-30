@@ -1,7 +1,6 @@
 body {
-  background-image: url(../assets/images/Background_Contacts.png);
-  background-repeat: no-repeat;
-  background-size: cover;
+  background-image: url(../assets/images/Background_Intro.png);
+  background-size: contain;
 }
 #container {
 }
@@ -50,4 +49,164 @@ h4 {
 #stack h1 {
   font: var(--title-lg);
   color: var(--gray-100);
+}
+
+#image {
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  display: block;
+  position: static;
+  margin: 0 auto 56px;
+}
+
+#tech {
+  display: flex;
+  flex-direction: row;
+  margin-top: 110px;
+  justify-content: center;
+  gap: 8px;
+}
+
+#github {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+#html {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+#css {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+#js {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+#react {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+
+#node {
+  /* Tag */
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  gap: 8px;
+
+  width: 114px;
+  height: 40px;
+
+  /* Base/gray-400 */
+  background: #292c34;
+  border-radius: 999px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
 }

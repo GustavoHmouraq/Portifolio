@@ -1,22 +1,30 @@
 #redes {
-  /* Contact */
-
-  /* Layout automático */
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 128px 120px 200px;
-  gap: 48px;
-
   width: 1366px;
   height: 787px;
-
-  background: url(image.png);
 
   /* Auto layout por dentro */
   flex: none;
   order: 3;
   align-self: stretch;
   flex-grow: 0;
+}
+
+#contatos- {
+  justify-items: center;
+  align-items: center;
+}
+
+#contatos- h3 {
+  justify-self: center;
+  color: var(--purple);
+}
+
+#contatos- h1 {
+  color: var(--gray-100);
+  justify-self: center;
+}
+
+#contatos- h4 {
+  color: var(--gray-200);
+  justify-self: center;
 }

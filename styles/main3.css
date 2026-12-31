@@ -5,3 +5,101 @@
   height: 480px;
   margin-top: 144px;
 }
+
+#servicos-1 h1 {
+  color: var(--gray-100);
+}
+
+#servicos-1 h3 {
+  color: var(--red);
+}
+
+#servicos-1 {
+  justify-items: center;
+  margin-top: 88px;
+}
+
+#servicos-2 {
+  display: flex;
+  justify-content: center;
+  margin-top: 56px;
+  gap: 16px;
+}
+
+#websites {
+  /* Card */
+
+  box-sizing: border-box;
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+
+  width: 280px;
+  height: 155px;
+
+  /* Base/gray-500 */
+  border: 2px solid #16181d;
+  border-radius: 12px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+#api {
+  /* Card */
+
+  /* Card */
+
+  box-sizing: border-box;
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+
+  width: 280px;
+  height: 155px;
+
+  /* Base/gray-500 */
+  border: 2px solid #16181d;
+  border-radius: 12px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}
+#dev {
+  /* Card */
+
+  box-sizing: border-box;
+
+  /* Layout automático */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  gap: 20px;
+
+  width: 280px;
+  height: 155px;
+
+  /* Base/gray-500 */
+  border: 2px solid #16181d;
+  border-radius: 12px;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+}

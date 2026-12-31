@@ -27,11 +27,7 @@
 }
 
 #websites {
-  /* Card */
-
   box-sizing: border-box;
-
-  /* Layout automático */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -42,23 +38,16 @@
   width: 280px;
   height: 155px;
 
-  /* Base/gray-500 */
   border: 2px solid #16181d;
   border-radius: 12px;
 
-  /* Auto layout por dentro */
   flex: none;
   order: 0;
   flex-grow: 0;
 }
 #api {
-  /* Card */
-
-  /* Card */
-
   box-sizing: border-box;
 
-  /* Layout automático */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -69,21 +58,16 @@
   width: 280px;
   height: 155px;
 
-  /* Base/gray-500 */
   border: 2px solid #16181d;
   border-radius: 12px;
 
-  /* Auto layout por dentro */
   flex: none;
   order: 0;
   flex-grow: 0;
 }
 #dev {
-  /* Card */
-
   box-sizing: border-box;
 
-  /* Layout automático */
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -94,11 +78,9 @@
   width: 280px;
   height: 155px;
 
-  /* Base/gray-500 */
   border: 2px solid #16181d;
   border-radius: 12px;
 
-  /* Auto layout por dentro */
   flex: none;
   order: 0;
   flex-grow: 0;

@@ -218,3 +218,22 @@ h4 {
   order: 0;
   flex-grow: 0;
 }
+
+#github:hover {
+  border: 1px solid gray;
+}
+#html:hover {
+  border: 1px solid gray;
+}
+#css:hover {
+  border: 1px solid gray;
+}
+#js:hover {
+  border: 1px solid gray;
+}
+#react:hover {
+  border: 1px solid gray;
+}
+#node:hover {
+  border: 1px solid gray;
+}

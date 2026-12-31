@@ -98,9 +98,27 @@
   flex-grow: 0;
 }
 
-.m-teste {
-  justify-content: center;
-  justify-items: center;
-  align-items: center;
-  align-content: center;
+.laq2 {
+  /* Entre em contato ou acompanhe as minhas redes sociais! */
+
+  width: 420px;
+  height: 22px;
+
+  /* Text Md */
+  font-family: "Maven Pro";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  /* ou 22px */
+  text-align: center;
+
+  /* Base/gray-200 */
+  color: #c0c4ce;
+
+  /* Auto layout por dentro */
+  flex: none;
+  order: 2;
+  align-self: stretch;
+  flex-grow: 0;
 }

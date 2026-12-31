@@ -121,3 +121,22 @@ h3 {
 #container p {
   color: var(--gray-200);
 }
+
+#travelgram:hover {
+  border: 1px solid gray;
+}
+#tech-news:hover {
+  border: 1px solid gray;
+}
+#pagina-de-receita:hover {
+  border: 1px solid gray;
+}
+#zingen:hover {
+  border: 1px solid gray;
+}
+#refund:hover {
+  border: 1px solid gray;
+}
+#pagina-de-turismo:hover {
+  border: 1px solid gray;
+}

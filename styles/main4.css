@@ -1,30 +1,114 @@
-#redes {
-  width: 1366px;
+.body {
+  width: 100%;
   height: 787px;
 
+  background: url(image.png);
+
   /* Auto layout por dentro */
-  flex: none;
-  order: 3;
-  align-self: stretch;
-  flex-grow: 0;
 }
 
-#contatos- {
+#contatos {
   justify-items: center;
-  align-items: center;
+  margin-top: 128px;
 }
 
-#contatos- h3 {
-  justify-self: center;
+#contatos h3 {
   color: var(--purple);
 }
 
-#contatos- h1 {
+#contatos h1 {
   color: var(--gray-100);
-  justify-self: center;
+  margin-top: 8px;
 }
 
-#contatos- h4 {
+#contatos h4 {
   color: var(--gray-200);
-  justify-self: center;
+  margin-top: 8px;
+}
+
+#redes {
+  justify-items: center;
+}
+
+#linkedin {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+
+  width: 400px;
+  height: 68px;
+
+  background: #292c34;
+  border-radius: 8px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  margin-top: 48px;
+  color: var(--gray-200);
+  justify-content: start;
+}
+
+#instagram {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+
+  width: 400px;
+  height: 68px;
+
+  background: #292c34;
+  border-radius: 8px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  margin-top: 16px;
+  color: var(--gray-200);
+  justify-content: start;
+}
+
+#githubb {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+
+  width: 400px;
+  height: 68px;
+
+  background: #292c34;
+  border-radius: 8px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  margin-top: 16px;
+  color: var(--gray-200);
+  justify-content: start;
+}
+
+#email {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 20px;
+  gap: 12px;
+
+  width: 400px;
+  height: 68px;
+
+  background: #292c34;
+  border-radius: 8px;
+
+  flex: none;
+  order: 0;
+  flex-grow: 0;
+  margin-top: 16px;
+  color: var(--gray-200);
 }

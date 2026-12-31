@@ -237,3 +237,7 @@ h4 {
 #node:hover {
   border: 1px solid gray;
 }
+
+#image {
+  margin-top: 210px;
+}

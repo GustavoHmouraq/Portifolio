@@ -49,6 +49,7 @@
   margin-top: 48px;
   color: var(--gray-200);
   justify-content: start;
+  box-sizing: border-box;
 }
 
 #instagram {
@@ -111,4 +112,17 @@
   flex-grow: 0;
   margin-top: 16px;
   color: var(--gray-200);
+}
+
+#linkedin:hover {
+  border: 1px solid gray;
+}
+#instagram:hover {
+  border: 1px solid gray;
+}
+#githubb:hover {
+  border: 1px solid gray;
+}
+#email:hover {
+  border: 1px solid gray;
 }
